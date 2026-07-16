@@ -1,0 +1,11 @@
+extender_type: "agent"
+extender_file: "agent_openmalleable_go.so"
+ax_file: "ax_config.axs"
+
+agent_name: "OpenMalleableAgentGo"
+agent_watermark: "0a0c0002"
+listeners:
+  - "OpenMalleableHTTP"
+  - "OpenMalleableTCP"
+  - "OpenMalleableDNS"
+multi_listeners: false
